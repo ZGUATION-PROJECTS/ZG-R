@@ -3,20 +3,20 @@
   "timestamp": 1744322299.0,
   "versions": [
     {
-      "timestamp": 1796981987.0,
-      "version": "7.8.3",
-      "versionCode": 783,
-      "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.8.3_783.zip",
-      "changelog": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.8.3_783.md",
-      "size": 12276455
-    },
-    {
       "timestamp": 1798027781.0,
       "version": "7.9.5",
       "versionCode": 795,
       "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.5_795.zip",
       "changelog": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.5_795.md",
       "size": 12398456
+    },
+    {
+      "timestamp": 1798060646.0,
+      "version": "7.9.6",
+      "versionCode": 796,
+      "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.6_796.zip",
+      "changelog": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.6_796.md",
+      "size": 12389592
     }
   ]
 }

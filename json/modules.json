@@ -9,7 +9,7 @@
   "description": "A wonderful collection of useful modules that are known or considered as hidden gems, all in one repo, It also contains ZG089's projects (modules) as well.",
   "metadata": {
     "version": 1,
-    "timestamp": 1798059577.211993
+    "timestamp": 1798086450.693331
   },
   "modules": [
     {
@@ -71,8 +71,8 @@
     {
       "id": "COPG",
       "name": "\u2728 COPG SPOOF \u2728",
-      "version": "7.9.5",
-      "versionCode": 795,
+      "version": "7.9.6",
+      "versionCode": 796,
       "author": "AlirezaParsi",
       "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
       "icon": "https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/webroot/icon.png",
@@ -101,8 +101,8 @@
         "message": "Advanced Android customization & spoofing \u2014 device, app, and system-level control with ROM-level capabilities."
       },
       "added": 0,
-      "timestamp": 1798027781.0,
-      "size": 12398456,
+      "timestamp": 1798060646.0,
+      "size": 12389592,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -126,20 +126,20 @@
       },
       "versions": [
         {
-          "timestamp": 1796981987.0,
-          "version": "7.8.3",
-          "versionCode": 783,
-          "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.8.3_783.zip",
-          "changelog": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.8.3_783.md",
-          "size": 12276455
-        },
-        {
           "timestamp": 1798027781.0,
           "version": "7.9.5",
           "versionCode": 795,
           "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.5_795.zip",
           "changelog": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.5_795.md",
           "size": 12398456
+        },
+        {
+          "timestamp": 1798060646.0,
+          "version": "7.9.6",
+          "versionCode": 796,
+          "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.6_796.zip",
+          "changelog": "https://zguation-projects.github.io/ZG-R/modules/COPG/7.9.6_796.md",
+          "size": 12389592
         }
       ]
     },
