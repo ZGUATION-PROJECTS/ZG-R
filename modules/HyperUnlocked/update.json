@@ -3,20 +3,20 @@
   "timestamp": 1763801319.0,
   "versions": [
     {
-      "timestamp": 1790178640.0,
-      "version": "v2.3.1",
-      "versionCode": 231,
-      "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/HyperUnlocked/v2.3.1_231.zip",
-      "changelog": "https://zguation-projects.github.io/ZG-R/modules/HyperUnlocked/v2.3.1_231.md",
-      "size": 80320
-    },
-    {
       "timestamp": 1792004361.0,
       "version": "v2.3.2",
       "versionCode": 232,
       "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/HyperUnlocked/v2.3.2_232.zip",
       "changelog": "https://zguation-projects.github.io/ZG-R/modules/HyperUnlocked/v2.3.2_232.md",
       "size": 80321
+    },
+    {
+      "timestamp": 1798288273.0,
+      "version": "v2.4.0",
+      "versionCode": 240,
+      "zipUrl": "https://zguation-projects.github.io/ZG-R/modules/HyperUnlocked/v2.4.0_240.zip",
+      "changelog": "https://zguation-projects.github.io/ZG-R/modules/HyperUnlocked/v2.4.0_240.md",
+      "size": 80353
     }
   ]
 }
